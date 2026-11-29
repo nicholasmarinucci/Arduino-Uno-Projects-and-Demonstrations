@@ -34,3 +34,4 @@ definitions.
 - Neopixel strips and boards demo
 - TFT (ILI9486) display demo
 - TFT touchscreen demo (No driver, libraries using ADC with YP, YM, XP, XM pins)
+- Reading the internal temp sensor inside the ATmega328P MCU.
